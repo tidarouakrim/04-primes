@@ -9,8 +9,8 @@ Le fichier ``main.py`` contient :
 
 - une fonction secondaire ``isprime()`` qui a pour but de vérifier si un entier est un nombre premier ou pas. 
   
-  - elle prend en argument un nombre entier ``p`` ;
-  - et retourne un booléen exprimant la vérité de « ``p`` est un nombre premier ». 
+  - ».elle prend en argument un nombre entier ``p`` ;
+  - et retourne un booléen exprimant la vérité de « ``p`` est un nombre premier  
   
 - la fonction principale ``main()`` qui fait quelques appels à la fonction secondaire permettant de vérifier son bon fonctionnement .
 
