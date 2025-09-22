@@ -1,3 +1,4 @@
+"fonction sqrt du module math pour calculer des racines carrées"
 from math import sqrt
 
 #### Fonction secondaire
